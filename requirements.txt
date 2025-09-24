@@ -1,0 +1,6 @@
+praw
+python-telegram-bot
+requests
+python-dotenv
+Pillow
+yt-dlp
